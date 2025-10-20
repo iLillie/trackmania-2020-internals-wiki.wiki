@@ -1,6 +1,5 @@
-# Basic Data Structures
+# FastBuffer
 
-## FastBuffer
 ```
 struct FastBuffer<T>
 {
